@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Malak Mobile</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Malak<span>Mobile</span></a>
+            
+            <div class="search-bar">
+                <input type="text" id="shopSearch" placeholder="Search products...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                <a href="profile.html" class="nav-icon profile-btn"><i class="fas fa-user-circle"></i></a>
+                <button class="mobile-menu-btn" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container page-container">
+        <!-- Sidebar Filters -->
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <i class="fas fa-filter"></i> FILTERS
+            </div>
+
+            <div class="filter-group">
+                <h4>Search</h4>
+                <div class="search-bar" style="max-width: 100%; margin-bottom: 0;">
+                    <input type="text" placeholder="Search products...">
+                    <i class="fas fa-search" style="margin-right: 10px; color: var(--text-muted);"></i>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Categories</h4>
+                <ul class="filter-list">
+                    <li><a href="#" class="active">All Products</a></li>
+                    <li><a href="#">LCD & Screens</a></li>
+                    <li><a href="#">Batteries</a></li>
+                    <li><a href="#">Chargers</a></li>
+                    <li><a href="#">Tools</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h4>Price Range</h4>
+                <div class="price-range">
+                    <input type="range" min="0" max="50000" value="25000">
+                    <div class="price-values">
+                        <span>PKR 0</span>
+                        <span>PKR <b>50,000</b></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Minimum Rating</h4>
+                <div class="rating-filter">
+                    <div class="rating-item"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> & Up</div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>View Mode</h4>
+                <div class="view-mode">
+                    <button class="view-btn active"><i class="fas fa-th-large"></i></button>
+                    <button class="view-btn"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Product Grid -->
+        <section class="main-content">
+            <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+                <h2 style="font-size: 3rem;">Inventory</h2>
+                <p>6 ITEMS AVAILABLE</p>
+            </div>
+
+            <div class="grid-3 product-grid" id="inventoryGrid">
+                <!-- Product 1 -->
+                <div class="product-card" data-name="iPhone 15 Pro OLED Screen">
+                    <div class="product-img">
+                        <span class="product-tag">OLED</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-1696446701796-da61225697cc?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">LCD</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <h4>iPhone 15 Pro OLED Screen</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 45,000</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-name="Samsung S23 Ultra Battery">
+                    <div class="product-img">
+                        <span class="product-tag" style="background: #007bff;">LIFE+</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-1610945415295-d9baf06 sequential8?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">BATTERY</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <h4>Samsung S23 Ultra Battery</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 8,500</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-name="65W GaN Fast Charger">
+                    <div class="product-img">
+                        <span class="product-tag" style="background: #ff6b00;">FAST</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-1616149163865-ac840 sequential6?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">CHARGER</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <h4>65W GaN Fast Charger</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 6,500</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-name="Samsung Galaxy S22 Screen">
+                    <div class="product-img">
+                        <span class="product-tag">NEW</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-16109452650 sequential5?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">LCD</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4.2</span>
+                        </div>
+                        <h4>Samsung Galaxy S22 Screen</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 35,000</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-name="iPhone 11 Battery Replacement">
+                    <div class="product-img">
+                        <span class="product-tag" style="background: #00d084;">OEM</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-1512499617640-c74ae sequential3?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">BATTERY</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4</span>
+                        </div>
+                        <h4>iPhone 11 Battery Replacement</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 4,500</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-name="4-Port USB-C Desktop Charger">
+                    <div class="product-img">
+                        <span class="product-tag" style="background: #ff6b00;">TOP</span>
+                        <div class="image-placeholder-sm" style="background-image: url('https://images.unsplash.com/photo-161614seq?auto=format&fit=crop&q=80&w=400'); background-size: cover;"></div>
+                    </div>
+                    <div class="product-details">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span class="cat-tag">CHARGER</span>
+                            <span style="font-size: 0.8rem; color: #ff9e00;"><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <h4>4-Port USB-C Desktop Charger</h4>
+                        <div class="price-row">
+                            <span class="price">PKR 12,000</span>
+                            <button class="add-btn"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Malak<span>Mobile</span></a>
+                <p>Leading provider of premium mobile parts and expert repair services. Quality you can trust, speed you can rely on.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="shop.html">Shop Essentials</a></li>
+                    <li><a href="index.html#repair">Repair Services</a></li>
+                    <li><a href="profile.html#orders">Track Your Order</a></li>
+                    <li><a href="#">Bulk Orders (B2B)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Get in Touch</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> help@malakmobile.com</li>
+                    <li><i class="fas fa-phone"></i> +92 3XX XXXXXXX</li>
+                    <li><i class="fas fa-location-dot"></i> Peshawar, Khyber Pakhtunkhwa, Pakistan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Malak Mobile Accessories. All Rights Reserved.</p>
+                <div class="payment-icons">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" height="20" style="filter: grayscale(1) invert(1);">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" height="20" style="filter: grayscale(1) invert(1); margin-left: 10px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

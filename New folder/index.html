@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malak Mobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="navbar-top">
+      <div class="logo">
+        <span class="brand-blue">MALAK</span> <span class="brand-white">MOBILE</span>
+      </div>
+
+      <div class="search-container">
+        <input type="text" placeholder="What are you looking for?" class="search-input">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="nav-icons">
+        <a href="#" class="icon-link"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" class="icon-link"><i class="fa-regular fa-user"></i></a>
+      </div>
+    </div>
+
+    <div class="navbar-items">
+      <a href="#" class="nav-item active">🏠 Home</a>
+      <a href="#" class="nav-item">📱 Display</a>
+      <a href="#" class="nav-item">🔋 Battery</a>
+      <a href="#" class="nav-item">🔌 Charging</a>
+      <a href="#" class="nav-item">📷 Camera</a>
+      <a href="#" class="nav-item">🎧 Audio</a>
+      <a href="#" class="nav-item">🧠 Motherboard</a>
+      <a href="#" class="nav-item">🔘 Buttons</a>
+      <a href="#" class="nav-item">🔗 Flex Cable</a>
+      <a href="#" class="nav-item">🧲 Body Parts</a>
+      <a href="#" class="nav-item">🌐 Network</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <!-- Left Content -->
+    <div class="hero-left">
+      <p class="eyebrow">Premium Mobile Solutions</p>
+
+      <h1 class="headline">
+        Upgrade Your<br>
+        <span class="blue">Mobile</span>
+        Experience
+      </h1>
+
+      <p class="subtext">
+        Premium parts, expert quality screens, and high-performance
+        batteries for all your devices. Engineered for perfection.
+      </p>
+
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search for parts (e.g. iPhone Screen)...">
+        <button>Search</button>
+      </div>
+
+      <div class="cta-group">
+        <button class="btn-primary">
+          Shop Now <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="btn-secondary">Explore</button>
+      </div>
+    </div>
+
+    <!-- Right Phone Visual -->
+    <div class="hero-right">
+      <div class="phone-frame">
+        <img src="hero_smartphone_repair.png" alt="Premium Smartphone Repair" class="hero-img">
+
+        <!-- quality badge -->
+        <div class="quality-badge">
+          <div class="badge-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="badge-text">
+            <p>Quality</p>
+            <strong>100% Tested</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parts-finder-section">
+    <div class="parts-finder-container">
+      <p class="section-label">Parts Finder</p>
+      <h2 class="section-title">Find Your <span>Part</span></h2>
+      <div class="title-bar">
+        <div class="yellow-line"></div>
+        <div class="gray-line"></div>
+      </div>
+
+      <div class="filter-card">
+        <div class="filter-grid">
+
+          <div class="filter-group">
+            <label class="filter-label">Select Brand</label>
+            <div class="select-wrap">
+              <select class="filter-select">
+                <option value="">Choose Brand</option>
+                <option>Apple</option>
+                <option>Samsung</option>
+                <option>Huawei</option>
+                <option>Xiaomi</option>
+                <option>OnePlus</option>
+                <option>Google</option>
+                <option>Sony</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Select Series</label>
+            <div class="select-wrap">
+              <select class="filter-select">
+                <option value="">Choose Series</option>
+                <option>iPhone 15 Series</option>
+                <option>iPhone 14 Series</option>
+                <option>iPhone 13 Series</option>
+                <option>Galaxy S Series</option>
+                <option>Galaxy A Series</option>
+                <option>Pixel Series</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Select Model</label>
+            <div class="select-wrap">
+              <select class="filter-select">
+                <option value="">Choose Model</option>
+                <option>iPhone 15 Pro Max</option>
+                <option>iPhone 15 Pro</option>
+                <option>iPhone 15</option>
+                <option>Galaxy S24 Ultra</option>
+                <option>Galaxy S24+</option>
+                <option>Pixel 9 Pro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Part Category</label>
+            <div class="select-wrap">
+              <select class="filter-select">
+                <option value="all">All Parts</option>
+                <option>Screens &amp; Displays</option>
+                <option>Batteries</option>
+                <option>Back Covers</option>
+                <option>Cameras</option>
+                <option>Charging Ports</option>
+                <option>Speakers</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="pf-search-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ambient glow -->
+  <div class="glow-blob glow-blob-1"></div>
+  <div class="glow-blob glow-blob-2"></div>
+
+  <section class="featured-collection-section">
+    <!-- Section Header -->
+    <div class="fc-header">
+      <div class="header-left">
+        <div class="fc-eyebrow">
+          <div class="fc-eyebrow-line"></div>
+          <span>Curated For You</span>
+        </div>
+        <h2 class="fc-title">Featured <span class="accent">Collection</span></h2>
+        <p class="fc-sub">Hand-picked premium parts for your devices.</p>
+      </div>
+      <a href="#" class="view-all-btn">
+        View All
+        <span class="arrow-icon"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="fc-tabs">
+      <button class="fc-tab active">All</button>
+      <button class="fc-tab">Screens</button>
+      <button class="fc-tab">Batteries</button>
+      <button class="fc-tab">Chargers</button>
+      <button class="fc-tab">Cameras</button>
+      <button class="fc-tab">Accessories</button>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="fc-grid">
+
+      <!-- Card 1: iPhone Screen -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+             <img src="ipone 15 disply.png" alt="iPhone 15 Pro OLED Screen">
+          <i class="fa-solid fa-mobile-screen placeholder-icon"></i>
+          <span class="img-badge">OLED</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">LCD / Display</span>
+          <p class="card-name">iPhone 15 Pro OLED Screen</p>
+          <div class="card-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(128 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot low"></div>
+            <span class="stock-text">Only 4 left in stock</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price">
+                <span class="currency">PKR</span>45,000
+                <span class="original">52,000</span>
+              </div>
+            </div>
+            <button class="add-btn">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Samsung Battery -->
+      <div class="product-card">
+        <div class="card-image">
+          <img src="battery.jpeg" alt="Samsung S23 Ultra Battery"
+            onerror="this.parentElement.classList.add('placeholder'); this.remove();">
+          <span class="img-badge badge-yellow">LIFE+</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Battery</span>
+          <p class="card-name">Samsung S23 Ultra Battery</p>
+          <div class="card-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(87 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships in 24hrs</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price">
+                <span class="currency">PKR</span>8,500
+              </div>
+            </div>
+            <button class="add-btn">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 65W Charger -->
+      <div class="product-card">
+        <div class="card-image">
+          <img src="Gemini_Generated_Image_fqxtalfqxtalfqxt.png" alt="65W GaN Fast Charger"
+            onerror="this.parentElement.classList.add('placeholder'); this.remove();">
+          <span class="img-badge badge-green">FAST</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Charger</span>
+          <p class="card-name">65W GaN Fast Charger</p>
+          <div class="card-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(214 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships today</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price">
+                <span class="currency">PKR</span>6,500
+                <span class="original">7,500</span>
+              </div>
+            </div>
+            <button class="add-btn">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: iPhone 14 Back Glass -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+            <img src="LCD.png" alt="iPhone 14 Back Glass">
+          <i class="fa-solid fa-layer-group placeholder-icon"></i>
+          <span class="img-badge">OEM</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Back Cover</span>
+          <p class="card-name">iPhone 14 Back Glass Panel</p>
+          <div class="card-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(53 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships today</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>3,200<span class="original">3,800</span></div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Samsung Galaxy S22 Screen -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+          <i class="fa-solid fa-tablet-screen-button placeholder-icon"></i>
+          <span class="img-badge">AMOLED</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">LCD / Display</span>
+          <p class="card-name">Samsung Galaxy S22 Screen</p>
+          <div class="card-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(176 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot low"></div>
+            <span class="stock-text">Only 6 left in stock</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>18,500</div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Wireless Charging Pad -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+          <i class="fa-solid fa-bolt placeholder-icon"></i>
+          <span class="img-badge badge-green">15W</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Charger</span>
+          <p class="card-name">15W Wireless Charging Pad</p>
+          <div class="card-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(99 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships in 24hrs</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>4,200<span class="original">5,000</span></div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7: iPhone 13 Camera Module -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+          <i class="fa-solid fa-camera placeholder-icon"></i>
+          <span class="img-badge badge-yellow">PRO</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Camera</span>
+          <p class="card-name">iPhone 13 Pro Camera Module</p>
+          <div class="card-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(61 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot low"></div>
+            <span class="stock-text">Only 2 left in stock</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>12,000<span class="original">14,500</span></div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8: Xiaomi Redmi Note 12 Battery -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+          <i class="fa-solid fa-battery-full placeholder-icon"></i>
+          <span class="img-badge">5000mAh</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Battery</span>
+          <p class="card-name">Redmi Note 12 Battery Pack</p>
+          <div class="card-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-count">(42 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships today</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>2,800</div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9: USB-C Charging Port -->
+      <div class="product-card">
+        <div class="card-image placeholder">
+          <i class="fa-solid fa-plug placeholder-icon"></i>
+          <span class="img-badge badge-green">NEW</span>
+          <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <span class="card-category">Accessories</span>
+          <p class="card-name">USB-C Charging Port Flex</p>
+          <div class="card-rating">
+            <span class="stars">★★★★★</span>
+            <span class="rating-count">(33 reviews)</span>
+          </div>
+          <div class="stock-row">
+            <div class="stock-dot"></div>
+            <span class="stock-text">In stock · Ships in 24hrs</span>
+          </div>
+          <div class="card-divider"></div>
+          <div class="card-footer">
+            <div class="price-block">
+              <div class="price-label">Price</div>
+              <div class="card-price"><span class="currency">PKR</span>1,500<span class="original">1,900</span></div>
+            </div>
+            <button class="add-btn"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    // Tab switching
+    document.querySelectorAll('.fc-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.fc-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      });
+    });
+
+    // Wishlist toggle
+    document.querySelectorAll('.wishlist-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const icon = btn.querySelector('i');
+        const isWished = icon.classList.contains('fa-solid');
+        icon.classList.toggle('fa-solid', !isWished);
+        icon.classList.toggle('fa-regular', isWished);
+        btn.style.color = isWished ? '' : '#ef4444';
+        btn.style.borderColor = isWished ? '' : 'rgba(239,68,68,0.3)';
+        btn.style.background = isWished ? '' : 'rgba(239,68,68,0.1)';
+      });
+    });
+
+    // Add to cart feedback
+    document.querySelectorAll('.add-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const original = btn.innerHTML;
+        btn.innerHTML = '<i class="fa-solid fa-check"></i> Added!';
+        btn.style.background = '#16a34a';
+        btn.style.boxShadow = '0 4px 16px rgba(22,163,74,0.35)';
+        setTimeout(() => {
+          btn.innerHTML = original;
+          btn.style.background = '';
+          btn.style.boxShadow = '';
+        }, 1800);
+      });
+    });
+  </script>
+
+</body>
+
+</html>

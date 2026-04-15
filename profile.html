@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Malak Mobile</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Malak<span>Mobile</span></a>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search products...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                <a href="profile.html" class="nav-icon profile-btn"><i class="fas fa-user-circle"></i></a>
+                <button class="mobile-menu-btn" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container page-container">
+        <!-- Profile Sidebar -->
+        <aside class="sidebar">
+            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 30px; padding: 0 10px;">
+                <div style="width: 60px; height: 60px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #fff;">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div>
+                    <h3 style="font-size: 1.1rem; font-weight: 700;">John Doe</h3>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">john@example.com</p>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#" class="profile-sidebar-item active">
+                    <i class="fas fa-id-card"></i> Profile Info
+                </a>
+                <a href="#" class="profile-sidebar-item">
+                    <i class="fas fa-map-marker-alt"></i> Address Book
+                </a>
+                <a href="#" class="profile-sidebar-item">
+                    <i class="fas fa-history"></i> Order History
+                </a>
+                <a href="#" class="profile-sidebar-item">
+                    <i class="fas fa-question-circle"></i> Support & Help
+                </a>
+                <a href="#" class="profile-sidebar-item logout-item">
+                    <i class="fas fa-sign-out-alt"></i> Sign Out
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Profile Content -->
+        <section class="main-content">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px;">
+                <h1 style="font-size: 3rem; font-weight: 700;">Profile Information</h1>
+                <button id="editBtn" style="background: none; border: none; outline: none; cursor: pointer; color: var(--primary); font-weight: 600; font-size: 0.95rem;">Edit Profile</button>
+            </div>
+
+            <div class="profile-info-grid">
+                <div class="info-field">
+                    <label>Full Name</label>
+                    <p id="profileName">John Doe</p>
+                </div>
+                <div class="info-field">
+                    <label>Email Address</label>
+                    <p id="profileEmail">john@example.com</p>
+                </div>
+                <div class="info-field">
+                    <label>Phone Number</label>
+                    <p id="profilePhone">+1 (555) 000-0000</p>
+                </div>
+                <div class="info-field">
+                    <label>Account Type</label>
+                    <p>Loyal Customer</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px;">
+                <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 30px;">Recent Activity</h3>
+                <div style="background: var(--bg-card); border: 1px solid var(--border-glass); border-radius: var(--radius-md); padding: 25px; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h4 style="font-size: 1rem; margin-bottom: 5px;">Order #MM-9382</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Purchased iPhone 15 Pro OLED Screen</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <span style="display: block; font-weight: 700; color: var(--accent-green);">Delivered</span>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">March 28, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Malak<span>Mobile</span></a>
+                <p>Leading provider of premium mobile parts and expert repair services. Quality you can trust, speed you can rely on.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="shop.html">Shop Essentials</a></li>
+                    <li><a href="index.html#repair">Repair Services</a></li>
+                    <li><a href="profile.html#orders">Track Your Order</a></li>
+                    <li><a href="#">Bulk Orders (B2B)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Get in Touch</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> help@malakmobile.com</li>
+                    <li><i class="fas fa-phone"></i> +92 3XX XXXXXXX</li>
+                    <li><i class="fas fa-location-dot"></i> Peshawar, Khyber Pakhtunkhwa, Pakistan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Malak Mobile Accessories. All Rights Reserved.</p>
+                <div class="payment-icons">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" height="20" style="filter: grayscale(1) invert(1);">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" height="20" style="filter: grayscale(1) invert(1); margin-left: 10px;">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Edit Profile Modal -->
+    <div id="editProfileModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Profile Information</h3>
+                <button id="cancelEditBtn" class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="input-group">
+                    <label for="editName">Full Name</label>
+                    <input type="text" id="editName" placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label for="editEmail">Email Address</label>
+                    <input type="email" id="editEmail" placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label for="editPhone">Phone Number</label>
+                    <input type="text" id="editPhone" placeholder="Enter your phone">
+                </div>
+                <button id="saveProfileBtn" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
